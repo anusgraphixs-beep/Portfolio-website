@@ -11,6 +11,25 @@ body{
   color:white;
 }
 
+.logo-box{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img{
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.logo-box h2{
+    color: white;
+    font-size: 22px;
+    font-family: Arial, sans-serif;
+    font-weight: 600;
+}
+
 /* NAVBAR */
 header{
   display:flex;
@@ -77,11 +96,36 @@ nav a:hover{
   color:#00aaff;
 }
 
-.about img{
-  width:280px;
+/* .image {
+  width:220px;
   border-radius:50%;
   box-shadow:0 0 30px #00aaff;
+  overflow: hidden;
 }
+
+.image img{
+ width: 100%;
+ display: block;
+ border-radius: 0%;
+} */
+
+.image-box{
+  width: 250px;
+  height: 350px;
+  border-radius: 50%;
+  box-shadow: 0 0 30px #00aaff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.image-box img{
+  width: 250px;
+  height: 350px;
+  border-radius: 50%;
+}
+
 
 /* SERVICES */
 .services{
